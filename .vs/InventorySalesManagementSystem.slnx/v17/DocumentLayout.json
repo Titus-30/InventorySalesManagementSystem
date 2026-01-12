@@ -1,0 +1,264 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2FF90280-32B0-43A7-9978-846809D3DBFA}|InventorySalesManagementSystem\\InventorySalesManagementSystem.csproj|C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\inventorysalesmanagementsystem\\dashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2FF90280-32B0-43A7-9978-846809D3DBFA}|InventorySalesManagementSystem\\InventorySalesManagementSystem.csproj|solutionrelative:inventorysalesmanagementsystem\\dashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FF90280-32B0-43A7-9978-846809D3DBFA}|InventorySalesManagementSystem\\InventorySalesManagementSystem.csproj|C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\inventorysalesmanagementsystem\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2FF90280-32B0-43A7-9978-846809D3DBFA}|InventorySalesManagementSystem\\InventorySalesManagementSystem.csproj|solutionrelative:inventorysalesmanagementsystem\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FF90280-32B0-43A7-9978-846809D3DBFA}|InventorySalesManagementSystem\\InventorySalesManagementSystem.csproj|C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\inventorysalesmanagementsystem\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FF90280-32B0-43A7-9978-846809D3DBFA}|InventorySalesManagementSystem\\InventorySalesManagementSystem.csproj|solutionrelative:inventorysalesmanagementsystem\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FF90280-32B0-43A7-9978-846809D3DBFA}|InventorySalesManagementSystem\\InventorySalesManagementSystem.csproj|C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\inventorysalesmanagementsystem\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2FF90280-32B0-43A7-9978-846809D3DBFA}|InventorySalesManagementSystem\\InventorySalesManagementSystem.csproj|solutionrelative:inventorysalesmanagementsystem\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FF90280-32B0-43A7-9978-846809D3DBFA}|InventorySalesManagementSystem\\InventorySalesManagementSystem.csproj|c:\\users\\pc\\downloads\\java\\inventorysalesmanagementsystem\\inventorysalesmanagementsystem\\inventorysalesmanagementsystem\\receivingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2FF90280-32B0-43A7-9978-846809D3DBFA}|InventorySalesManagementSystem\\InventorySalesManagementSystem.csproj|solutionrelative:inventorysalesmanagementsystem\\receivingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FF90280-32B0-43A7-9978-846809D3DBFA}|InventorySalesManagementSystem\\InventorySalesManagementSystem.csproj|c:\\users\\pc\\downloads\\java\\inventorysalesmanagementsystem\\inventorysalesmanagementsystem\\inventorysalesmanagementsystem\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FF90280-32B0-43A7-9978-846809D3DBFA}|InventorySalesManagementSystem\\InventorySalesManagementSystem.csproj|solutionrelative:inventorysalesmanagementsystem\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FF90280-32B0-43A7-9978-846809D3DBFA}|InventorySalesManagementSystem\\InventorySalesManagementSystem.csproj|c:\\users\\pc\\downloads\\java\\inventorysalesmanagementsystem\\inventorysalesmanagementsystem\\inventorysalesmanagementsystem\\reportsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FF90280-32B0-43A7-9978-846809D3DBFA}|InventorySalesManagementSystem\\InventorySalesManagementSystem.csproj|solutionrelative:inventorysalesmanagementsystem\\reportsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FF90280-32B0-43A7-9978-846809D3DBFA}|InventorySalesManagementSystem\\InventorySalesManagementSystem.csproj|C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\inventorysalesmanagementsystem\\reportsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2FF90280-32B0-43A7-9978-846809D3DBFA}|InventorySalesManagementSystem\\InventorySalesManagementSystem.csproj|solutionrelative:inventorysalesmanagementsystem\\reportsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FF90280-32B0-43A7-9978-846809D3DBFA}|InventorySalesManagementSystem\\InventorySalesManagementSystem.csproj|C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\inventorysalesmanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FF90280-32B0-43A7-9978-846809D3DBFA}|InventorySalesManagementSystem\\InventorySalesManagementSystem.csproj|solutionrelative:inventorysalesmanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FF90280-32B0-43A7-9978-846809D3DBFA}|InventorySalesManagementSystem\\InventorySalesManagementSystem.csproj|C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\inventorysalesmanagementsystem\\salesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FF90280-32B0-43A7-9978-846809D3DBFA}|InventorySalesManagementSystem\\InventorySalesManagementSystem.csproj|solutionrelative:inventorysalesmanagementsystem\\salesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FF90280-32B0-43A7-9978-846809D3DBFA}|InventorySalesManagementSystem\\InventorySalesManagementSystem.csproj|C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\inventorysalesmanagementsystem\\salesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2FF90280-32B0-43A7-9978-846809D3DBFA}|InventorySalesManagementSystem\\InventorySalesManagementSystem.csproj|solutionrelative:inventorysalesmanagementsystem\\salesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FF90280-32B0-43A7-9978-846809D3DBFA}|InventorySalesManagementSystem\\InventorySalesManagementSystem.csproj|C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\inventorysalesmanagementsystem\\customerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FF90280-32B0-43A7-9978-846809D3DBFA}|InventorySalesManagementSystem\\InventorySalesManagementSystem.csproj|solutionrelative:inventorysalesmanagementsystem\\customerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FF90280-32B0-43A7-9978-846809D3DBFA}|InventorySalesManagementSystem\\InventorySalesManagementSystem.csproj|C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\inventorysalesmanagementsystem\\customerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2FF90280-32B0-43A7-9978-846809D3DBFA}|InventorySalesManagementSystem\\InventorySalesManagementSystem.csproj|solutionrelative:inventorysalesmanagementsystem\\customerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FF90280-32B0-43A7-9978-846809D3DBFA}|InventorySalesManagementSystem\\InventorySalesManagementSystem.csproj|C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\inventorysalesmanagementsystem\\dashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FF90280-32B0-43A7-9978-846809D3DBFA}|InventorySalesManagementSystem\\InventorySalesManagementSystem.csproj|solutionrelative:inventorysalesmanagementsystem\\dashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FF90280-32B0-43A7-9978-846809D3DBFA}|InventorySalesManagementSystem\\InventorySalesManagementSystem.csproj|C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\inventorysalesmanagementsystem\\productform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2FF90280-32B0-43A7-9978-846809D3DBFA}|InventorySalesManagementSystem\\InventorySalesManagementSystem.csproj|solutionrelative:inventorysalesmanagementsystem\\productform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RegisterForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\RegisterForm.cs",
+              "RelativeDocumentMoniker": "InventorySalesManagementSystem\\RegisterForm.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\RegisterForm.cs [Design]*",
+              "RelativeToolTip": "InventorySalesManagementSystem\\RegisterForm.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T09:04:00.752Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\LoginForm.cs",
+              "RelativeDocumentMoniker": "InventorySalesManagementSystem\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\LoginForm.cs [Design]*",
+              "RelativeToolTip": "InventorySalesManagementSystem\\LoginForm.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T09:03:12.261Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\LoginForm.cs",
+              "RelativeDocumentMoniker": "InventorySalesManagementSystem\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\LoginForm.cs*",
+              "RelativeToolTip": "InventorySalesManagementSystem\\LoginForm.cs*",
+              "ViewState": "AgIAAFYAAAAAAAAAAAArwGAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T10:13:02.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DashboardForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\DashboardForm.cs",
+              "RelativeDocumentMoniker": "InventorySalesManagementSystem\\DashboardForm.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\DashboardForm.cs [Design]",
+              "RelativeToolTip": "InventorySalesManagementSystem\\DashboardForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T09:02:55.588Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ReceivingForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\ReceivingForm.cs",
+              "RelativeDocumentMoniker": "InventorySalesManagementSystem\\ReceivingForm.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\ReceivingForm.cs [Design]",
+              "RelativeToolTip": "InventorySalesManagementSystem\\ReceivingForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T12:02:32.368Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RegisterForm.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\RegisterForm.cs",
+              "RelativeDocumentMoniker": "InventorySalesManagementSystem\\RegisterForm.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\RegisterForm.cs*",
+              "RelativeToolTip": "InventorySalesManagementSystem\\RegisterForm.cs*",
+              "ViewState": "AgIAAJ8AAAAAAAAAAAArwKkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T07:25:16.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ReportsForm.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\ReportsForm.cs",
+              "RelativeDocumentMoniker": "InventorySalesManagementSystem\\ReportsForm.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\ReportsForm.cs",
+              "RelativeToolTip": "InventorySalesManagementSystem\\ReportsForm.cs",
+              "ViewState": "AgIAAPQAAAAAAAAAAAAqwPkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T10:56:03.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CustomerForm.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\CustomerForm.cs",
+              "RelativeDocumentMoniker": "InventorySalesManagementSystem\\CustomerForm.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\CustomerForm.cs*",
+              "RelativeToolTip": "InventorySalesManagementSystem\\CustomerForm.cs*",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwBwAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T09:25:38.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "InventorySalesManagementSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\Program.cs",
+              "RelativeToolTip": "InventorySalesManagementSystem\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T10:55:22.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ReportsForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\ReportsForm.cs",
+              "RelativeDocumentMoniker": "InventorySalesManagementSystem\\ReportsForm.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\ReportsForm.cs [Design]",
+              "RelativeToolTip": "InventorySalesManagementSystem\\ReportsForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T09:04:27.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SalesForm.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\SalesForm.cs",
+              "RelativeDocumentMoniker": "InventorySalesManagementSystem\\SalesForm.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\SalesForm.cs",
+              "RelativeToolTip": "InventorySalesManagementSystem\\SalesForm.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAgwJAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T09:45:46.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SalesForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\SalesForm.cs",
+              "RelativeDocumentMoniker": "InventorySalesManagementSystem\\SalesForm.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\SalesForm.cs [Design]*",
+              "RelativeToolTip": "InventorySalesManagementSystem\\SalesForm.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T09:04:33.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DashboardForm.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\DashboardForm.cs",
+              "RelativeDocumentMoniker": "InventorySalesManagementSystem\\DashboardForm.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\DashboardForm.cs",
+              "RelativeToolTip": "InventorySalesManagementSystem\\DashboardForm.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAUBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T09:24:39.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CustomerForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\CustomerForm.cs",
+              "RelativeDocumentMoniker": "InventorySalesManagementSystem\\CustomerForm.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\CustomerForm.cs [Design]*",
+              "RelativeToolTip": "InventorySalesManagementSystem\\CustomerForm.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T09:02:44.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ProductForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\ProductForm.cs",
+              "RelativeDocumentMoniker": "InventorySalesManagementSystem\\ProductForm.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\JAVA\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\InventorySalesManagementSystem\\ProductForm.cs [Design]",
+              "RelativeToolTip": "InventorySalesManagementSystem\\ProductForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T09:03:52.119Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
